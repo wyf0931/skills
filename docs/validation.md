@@ -12,7 +12,7 @@ Date: 2026-12-22.
 
 ## Not established
 
-- Native discovery and execution on every host. `npx skills add https://github.com/wyf0931/skills --list` discovery is checked separately after publishing.
+- Native discovery and execution on every host. `npx skills add https://github.com/wyf0931/skills --list` was executed after publishing on 2026-12-22 and discovered all 18 skills.
 - Independent behavior evaluation of each skill on a real task.
 - Runtime testing of Python scripts that require external network access or optional dependencies (`httpx`, `jieba`, `uv`).
 
