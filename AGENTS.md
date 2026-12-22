@@ -2,9 +2,8 @@
 
 Personal, portable agent skills. Keep changes small and useful.
 
-- Categories: `engineering/`, `creation/`, `design/`, `thinking/`.
+- Categories: `engineering/`, `data/`, `research/`.
 - Each skill lives in `<category>/<name>/SKILL.md`; names are unique across categories.
-- Before creating or adapting a skill, read `engineering/adapt-agent-skill/SKILL.md` and its platform reference when needed.
 - Use standard `name` and `description` frontmatter. Add optional fields only for a concrete need. Keep descriptions precise about when to trigger.
 - Each installed skill must work on its own. References and scripts must stay inside its folder. Do not depend on this file, sibling skills, or repository docs at runtime.
 - Prefer instructions about outcomes and decisions over rigid templates. Read references only when relevant. Do not add a script when prose is sufficient.
@@ -14,6 +13,7 @@ Personal, portable agent skills. Keep changes small and useful.
 - Preserve source attribution and license notices. Mark invented examples and unverified technical behavior.
 - Keep `README.md` and `README.zh-CN.md` catalogs and installation instructions consistent.
 - Check platform claims against first-party docs or source. Record a date/version. Distinguish format checks, discovery checks, and real task execution.
+- Never commit personal credentials, local absolute paths, cookies, or user-specific query parameters into a skill.
 
 ## Checks
 

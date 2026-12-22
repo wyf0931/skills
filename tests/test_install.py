@@ -17,38 +17,38 @@ class InstallTest(unittest.TestCase):
     def test_copies_complete_independent_bundle(self):
         with tempfile.TemporaryDirectory() as directory, contextlib.redirect_stdout(io.StringIO()):
             root = Path(directory)
-            installer.install(["write-tutorial"], root)
-            source = installer.ROOT / "creation/write-tutorial"
+            installer.install(["data-collector"], root)
+            source = installer.ROOT / "data/data-collector"
             for file in source.rglob("*"):
                 if file.is_file():
-                    self.assertEqual(file.read_bytes(), (root / "write-tutorial" / file.relative_to(source)).read_bytes())
+                    self.assertEqual(file.read_bytes(), (root / "data-collector" / file.relative_to(source)).read_bytes())
 
     def test_conflict_prevents_all_copies(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
-            conflict = root / "write-reference"
+            conflict = root / "paper-paradigm"
             conflict.mkdir()
             marker = conflict / "SKILL.md"
             marker.write_text("user-owned content")
             with self.assertRaises(ValueError):
-                installer.install(["write-tutorial", "write-reference"], root)
+                installer.install(["research-discovery", "paper-paradigm"], root)
             self.assertEqual(marker.read_text(), "user-owned content")
-            self.assertFalse((root / "write-tutorial").exists())
+            self.assertFalse((root / "research-discovery").exists())
 
     def test_unknown_name_does_not_create_destination(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory) / "not-created"
             with self.assertRaises(ValueError):
-                installer.install(["write-tutorial", "../unknown"], root)
+                installer.install(["research-discovery", "../unknown"], root)
             self.assertFalse(root.exists())
 
     def test_broken_symlink_is_not_overwritten(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
-            target = root / "write-tutorial"
+            target = root / "research-discovery"
             target.symlink_to(root / "missing", target_is_directory=True)
             with self.assertRaises(ValueError):
-                installer.install(["write-tutorial"], root)
+                installer.install(["research-discovery"], root)
             self.assertTrue(target.is_symlink())
 
 
