@@ -17,7 +17,7 @@ Never jump straight to a heavy headless browser when a fast HTTP or API path exi
 | **1. Direct API / RSS / Sitemap** | JSON APIs, GraphQL, RSS/Atom, `sitemap.xml`, XHR endpoints | `curl`, `curl-cffi`, `jq` | — |
 | **2. Static SSR HTML / Article** | Server-rendered HTML, blogs, docs, news articles | `curl` / `curl-cffi` + `pup`, `defuddle`, `trafilatura` | `defuddle` |
 | **3. Protected / JS / Multi-page Crawl** | TLS fingerprinting, dynamic rendering, adaptive selectors, concurrent spiders | `scrapling` CLI (`--ai-targeted`) or Python `scrapling` via `uv` | `scrapling-official` |
-| **4. Interactive SPA / Complex Pagination** | React/Vue/Next.js CSR, infinite scroll, "Load More", form/filter state, network capture | `playwright-cli`, `chrome-devtools` MCP | `playwright-cli`, `spa-web-scraping` |
+| **4. Interactive SPA / Complex Pagination** | React/Vue/Next.js CSR, infinite scroll, "Load More", form/filter state, network capture | `playwright-cli`, `chrome-devtools` MCP | `playwright-cli` |
 | **5. Documents & Unstructured Media** | PDF, DOCX, PPTX, EPUB, HTML-to-MD/DOCX, scanned images, video transcripts | `pandoc`, `yt-dlp` + `ffmpeg`, `uv` scripts | `pdf`, `docx`, `xlsx`, `deepseek-ocr`, `youtube-collector` |
 
 ### Quick Recon Checklist (Run Before Writing Scrapers)
@@ -33,7 +33,7 @@ All of the following tools are installed locally; prefer zero-pollution executio
 - **HTML & JSON Extraction**: `jq` (JSON query/reshape), `pup` (CSS selector CLI for HTML: `pup 'article h2 text{}'`, `pup 'a attr{href}'`, `pup 'json{}'`).
 - **Article / Clean Markdown Extraction**: `defuddle parse <url> --md`, `trafilatura -u <url> --output-format markdown|json|csv`.
 - **Adaptive Scraping & Spiders**: `scrapling extract get|fetch <url> <out> --ai-targeted` (always pass `--ai-targeted` on CLI to guard against prompt injection). Load `scrapling-official` for Python `Fetcher` / `StealthyFetcher` / `Spider`.
-- **Browser Automation**: `playwright-cli` or `chrome-devtools` MCP. Load `playwright-cli` and `spa-web-scraping` for multi-step interaction, pagination, and JS evaluation.
+- **Browser Automation**: `playwright-cli` or `chrome-devtools` MCP for multi-step interaction, pagination, and JS evaluation.
 - **Document Conversion**: `pandoc` (`pandoc input.html -f html -t gfm -o output.md`, DOCX/EPUB/RST/LaTeX/HTML ↔ Markdown/JSON).
 - **Python & Data Processing (`uv`)**: Use `uv run --with ...` so dependencies never pollute system Python:
   - Tabular & Excel: `uv run --with pandas --with openpyxl --with pyarrow script.py`
