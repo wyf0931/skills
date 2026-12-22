@@ -2,7 +2,7 @@
 
 Personal, portable agent skills. Keep changes small and useful.
 
-- Categories: `engineering/`, `data/`, `research/`.
+- Categories: `data/`, `research/`.
 - Each skill lives in `<category>/<name>/SKILL.md`; names are unique across categories.
 - Use standard `name` and `description` frontmatter. Add optional fields only for a concrete need. Keep descriptions precise about when to trigger.
 - Each installed skill must work on its own. References and scripts must stay inside its folder. Do not depend on this file, sibling skills, or repository docs at runtime.

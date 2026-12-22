@@ -2,12 +2,11 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-Scott's personal agent skills for engineering, data collection, and research. Each skill is a self-contained folder; install only the skills you need.
+Scott's personal agent skills for data collection and research. Each skill is a self-contained folder; install only the skills you need.
 
 | Category | Skills |
 | --- | --- |
-| **Engineering** | [elite-coder](engineering/elite-coder/SKILL.md) — principal-engineer delivery and debugging playbook · [spec-pipeline](engineering/spec-pipeline/SKILL.md) — deterministic spec-first task pipeline |
-| **Data** | [data-collector](data/data-collector/SKILL.md) — multi-source collection, cleaning, and structured persistence · [youtube-collector](data/youtube-collector/SKILL.md) — yt-dlp metadata and transcript collection · [domain-ip-investigation](data/domain-ip-investigation/SKILL.md) — domain/IP, DNS, CDN, WHOIS, ICP, and TLS investigation · [arxiv-hub](data/arxiv-hub/SKILL.md) — arXiv search and full-text reading · [hackernews-hub](data/hackernews-hub/SKILL.md) — Hacker News search, stories, comments, and profiles · [reddit-hub](data/reddit-hub/SKILL.md) — Reddit community research · [wikipedia-hub](data/wikipedia-hub/SKILL.md) — multilingual Wikipedia search and reading · [spa-web-scraping](data/spa-web-scraping/SKILL.md) — JS-rendered SPA reconnaissance and structured extraction |
+| **Data** | [data-collector](data/data-collector/SKILL.md) — multi-source collection, cleaning, and structured persistence · [youtube-collector](data/youtube-collector/SKILL.md) — yt-dlp metadata and transcript collection · [domain-ip-investigation](data/domain-ip-investigation/SKILL.md) — domain/IP, DNS, CDN, WHOIS, ICP, and TLS investigation · [arxiv-hub](data/arxiv-hub/SKILL.md) — arXiv search and full-text reading · [hackernews-hub](data/hackernews-hub/SKILL.md) — Hacker News search, stories, comments, and profiles · [reddit-hub](data/reddit-hub/SKILL.md) — Reddit community research · [wikipedia-hub](data/wikipedia-hub/SKILL.md) — multilingual Wikipedia search and reading |
 | **Research** | [research-discovery](research/research-discovery/SKILL.md) — topic exploration and candidate research questions · [research-proposition](research/research-proposition/SKILL.md) — propositions, hypotheses, and scope checks · [paper-paradigm](research/paper-paradigm/SKILL.md) — argument-chain audit and paper framework · [research-evidence](research/research-evidence/SKILL.md) — traceable evidence matrices · [research-execution](research/research-execution/SKILL.md) — executable research workflow and status boundaries · [style-distillation](research/style-distillation/SKILL.md) — quantifiable Chinese style profiles and rewrite checks · [cn-empirical-journal-style](research/cn-empirical-journal-style/SKILL.md) — Chinese empirical economics/management journal style · [sasq-journal-style](research/sasq-journal-style/SKILL.md) — 《南亚研究季刊》 journal style |
 
 ## Use

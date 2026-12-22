@@ -8,7 +8,7 @@ import shutil
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-CATEGORIES = ("engineering", "data", "research")
+CATEGORIES = ("data", "research")
 PROJECT_ROOTS = {
     "codex": ".agents/skills", "pi": ".pi/skills",
     "claude": ".claude/skills", "hermes": ".hermes/skills", "dsh": ".dsh/skills",
